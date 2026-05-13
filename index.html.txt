@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>GreenFuture</title>
+<style>
+body{
+  margin:0;
+  font-family: Arial;
+  background:#07130d;
+  color:white;
+  text-align:center;
+}
+
+header{
+  padding:60px;
+  background:linear-gradient(#0b3d20,#07130d);
+}
+
+h1{
+  font-size:40px;
+  color:#00ff88;
+}
+
+button{
+  padding:15px 25px;
+  border:none;
+  background:#00ff88;
+  cursor:pointer;
+  margin-top:20px;
+  border-radius:10px;
+}
+
+section{
+  padding:60px;
+}
+
+.card{
+  background:#0c2230;
+  margin:10px;
+  padding:20px;
+  border-radius:10px;
+  display:inline-block;
+  width:200px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>GreenFuture 🌍</h1>
+  <p>Salviamo il pianeta insieme</p>
+  <button onclick="alert('Grazie per il tuo supporto 🌱')">
+    Dona ora
+  </button>
+</header>
+
+<section>
+  <h2>Il nostro impatto</h2>
+
+  <div class="card">🌳 Alberi</div>
+  <div class="card">🌊 Oceani puliti</div>
+  <div class="card">♻️ Plastica ridotta</div>
+</section>
+
+</body>
+</html>
